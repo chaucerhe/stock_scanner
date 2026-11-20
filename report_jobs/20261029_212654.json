@@ -1,0 +1,93 @@
+{
+  "id": "20261029_212654",
+  "status": "partial",
+  "created_at": "2026-10-29 21:26:54",
+  "save_dir": "/Users/bytedance/Documents/财经/10.29",
+  "stocks": [
+    {
+      "code": "sh603348",
+      "name": "文灿股份"
+    },
+    {
+      "code": "sh603898",
+      "name": "好莱客"
+    },
+    {
+      "code": "sz002032",
+      "name": "苏 泊 尔"
+    },
+    {
+      "code": "sz001328",
+      "name": "登康口腔"
+    },
+    {
+      "code": "sz001282",
+      "name": "三联锻造"
+    },
+    {
+      "code": "sh601766",
+      "name": "中国中车"
+    },
+    {
+      "code": "sh603766",
+      "name": "隆鑫通用"
+    },
+    {
+      "code": "sh603258",
+      "name": "电魂网络"
+    },
+    {
+      "code": "sh600886",
+      "name": "国投电力"
+    }
+  ],
+  "results": {
+    "sh603348": {
+      "status": "failed",
+      "name": "文灿股份",
+      "error": "服务进程卡死重启，任务中断，请重新生成"
+    },
+    "sh603898": {
+      "status": "done",
+      "name": "好莱客",
+      "docx": "/Users/bytedance/Documents/财经/10.29/好莱客财务数据与K线分析.docx",
+      "output_tail": "33:06.395743Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/bytedance/.trae/cli/shell_snapshots/01a187d7-96d5-7cf1-973b-8d117a5ad41c.1793280415556168000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n2026-10-29T13:33:06.396267Z  INFO codex_startup_diagnostics: startup phase started startup.schema_version=1 startup.phase=\"file_watcher.remove_subscriber\" startup.trace_id=\"98129-124\" startup.outcome=\"started\" startup.operation_id=\"98129-1136\"\n2026-10-29T13:33:06.396298Z  INFO codex_startup_diagnostics: startup phase completed startup.schema_version=1 startup.phase=\"file_watcher.remove_subscriber\" startup.trace_id=\"98129-124\" startup.outcome=\"ok\" startup.elapsed_ms=0 startup.operation_id=\"98129-1136\"\ntokens used\n84,208\n"
+    },
+    "sz002032": {
+      "status": "done",
+      "name": "苏 泊 尔",
+      "docx": "/Users/bytedance/Documents/财经/10.29/苏泊尔财务数据与K线分析.docx",
+      "output_tail": "43a65b7}:submission_dispatch{otel.name=\"op.dispatch.shutdown\" submission.id=\"01a187dc-f300-79a3-8ebb-e0e97e384c69\" codex.op=\"shutdown\"}: codex_core::session::handlers: Shutting down agent instance thread_id=01a187d7-98be-7360-a7ca-0808a43a65b7 hooks_ms=0 mcp_ms=0 total_ms=1\n2026-10-29T13:32:46.950336Z  INFO codex_startup_diagnostics: startup phase started startup.schema_version=1 startup.phase=\"file_watcher.remove_subscriber\" startup.trace_id=\"98130-118\" startup.outcome=\"started\" startup.operation_id=\"98130-1082\"\n2026-10-29T13:32:46.950352Z  INFO codex_startup_diagnostics: startup phase completed startup.schema_version=1 startup.phase=\"file_watcher.remove_subscriber\" startup.trace_id=\"98130-118\" startup.outcome=\"ok\" startup.elapsed_ms=0 startup.operation_id=\"98130-1082\"\ntokens used\n81,862\n"
+    },
+    "sz001328": {
+      "status": "failed",
+      "name": "登康口腔",
+      "error": "服务进程卡死重启，任务中断，请重新生成"
+    },
+    "sz001282": {
+      "status": "failed",
+      "name": "三联锻造",
+      "error": "服务进程卡死重启，任务中断，请重新生成"
+    },
+    "sh601766": {
+      "status": "failed",
+      "name": "中国中车",
+      "error": "服务进程卡死重启，任务中断，请重新生成"
+    },
+    "sh603766": {
+      "status": "failed",
+      "name": "隆鑫通用",
+      "error": "服务进程卡死重启，任务中断，请重新生成"
+    },
+    "sh603258": {
+      "status": "failed",
+      "name": "电魂网络",
+      "error": "服务进程卡死重启，任务中断，请重新生成"
+    },
+    "sh600886": {
+      "status": "failed",
+      "name": "国投电力",
+      "error": "服务进程卡死重启，任务中断，请重新生成"
+    }
+  }
+}

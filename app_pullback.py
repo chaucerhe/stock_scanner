@@ -1523,7 +1523,7 @@ def scan_hot():
 
     # 按乖离率 abs(bias_20) 升序排序，精选前 20 只完美形态进入伏击圈
     passed_results = sorted(results, key=lambda x: abs(x.get('bias_20', 0)))[:20]
-    return jsonify({"status": "success", "results": passed_results})
+    return jsonify({"status": "success", "results": passed_results, "total_scanned": len(stocks)})
 
 
 @app.route('/api/scan_rebound', methods=['POST'])
